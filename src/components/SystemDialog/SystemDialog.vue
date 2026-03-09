@@ -3,18 +3,7 @@ import { computed } from "vue";
 import { AnimatePresence, motion } from "motion-v";
 import Button from "../Button/Button.vue";
 import HexGridBackground from "../HexGridBackground/HexGridBackground.vue";
-
-export interface SystemDialogProps {
-  open: boolean;
-  title?: string;
-  severity?: "normal" | "warning" | "critical";
-  acceptText?: string;
-  declineText?: string;
-  showAcceptButton?: boolean;
-  showDeclineButton?: boolean;
-  showHazardStripes?: boolean;
-  class?: string;
-}
+import type { SystemDialogProps } from "./types";
 
 const props = withDefaults(defineProps<SystemDialogProps>(), {
   title: "SYSTEM NOTIFICATION",

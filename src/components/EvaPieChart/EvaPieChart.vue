@@ -1,12 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { motion } from "motion-v";
-
-export interface EvaPieSlice {
-  label: string;
-  value: number;
-  color?: string;
-}
+import type { EvaPieSlice } from "./types";
 
 interface EvaPieChartProps {
   slices: EvaPieSlice[];

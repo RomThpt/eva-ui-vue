@@ -1,12 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, watch, onUnmounted } from "vue";
-
-export type MagiStatus = "idle" | "computing" | "accepted" | "rejected";
-
-export interface MagiVote {
-  name: string;
-  status: MagiStatus;
-}
+import type { MagiVote, MagiStatus } from "./types";
 
 interface MagiSystemPanelProps {
   votes: MagiVote[];

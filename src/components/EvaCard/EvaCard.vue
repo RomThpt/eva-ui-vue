@@ -3,7 +3,7 @@ import { computed } from "vue";
 
 interface EvaCardProps {
   title?: string;
-  variant?: "default" | "alert";
+  variant?: "default" | "orange" | "red" | "cyan" | "green" | "alert";
   cutSize?: number;
   class?: string;
 }
@@ -14,18 +14,42 @@ const props = withDefaults(defineProps<EvaCardProps>(), {
   class: "",
 });
 
-const VARIANT_CONFIG = {
+const VARIANT_CONFIG: Record<string, { borderColor: string; titleColor: string; glowColor: string; decorColor: string }> = {
   default: {
     borderColor: "#00FF00",
     titleColor: "text-eva-green",
     glowColor: "rgba(0, 255, 0, 0.08)",
     decorColor: "bg-eva-green",
   },
+  green: {
+    borderColor: "#00FF00",
+    titleColor: "text-eva-green",
+    glowColor: "rgba(0, 255, 0, 0.08)",
+    decorColor: "bg-eva-green",
+  },
+  orange: {
+    borderColor: "#FF9900",
+    titleColor: "text-eva-orange",
+    glowColor: "rgba(255, 153, 0, 0.08)",
+    decorColor: "bg-eva-orange",
+  },
+  red: {
+    borderColor: "#FF0000",
+    titleColor: "text-eva-red",
+    glowColor: "rgba(255, 0, 0, 0.12)",
+    decorColor: "bg-eva-red",
+  },
   alert: {
     borderColor: "#FF0000",
     titleColor: "text-eva-red",
     glowColor: "rgba(255, 0, 0, 0.12)",
     decorColor: "bg-eva-red",
+  },
+  cyan: {
+    borderColor: "#00FFFF",
+    titleColor: "text-eva-cyan",
+    glowColor: "rgba(0, 255, 255, 0.08)",
+    decorColor: "bg-eva-cyan",
   },
 };
 

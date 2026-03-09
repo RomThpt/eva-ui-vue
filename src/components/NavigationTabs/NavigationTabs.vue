@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import { computed } from "vue";
 import { motion } from "motion-v";
-
-export interface NavigationTab {
-  id: string;
-  label: string;
-  icon?: string;
-  disabled?: boolean;
-}
+import type { NavigationTab } from "./types";
 
 interface NavigationTabsProps {
   tabs: NavigationTab[];

@@ -1,15 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted, onUnmounted } from "vue";
 import { motion } from "motion-v";
-
-export interface DataGridColumn {
-  key: string;
-  header: string;
-  width?: string;
-  align?: "left" | "center" | "right";
-  sortable?: boolean;
-  type?: "string" | "int" | "float" | "datetime" | "auto";
-}
+import type { DataGridColumn } from "./types";
 
 interface DataGridProps {
   columns: DataGridColumn[];

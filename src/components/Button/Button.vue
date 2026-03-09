@@ -3,7 +3,7 @@ import { computed } from "vue";
 import { motion } from "motion-v";
 
 interface ButtonProps {
-  variant?: "primary" | "danger" | "ghost" | "terminal";
+  variant?: "primary" | "secondary" | "danger" | "ghost" | "terminal";
   size?: "sm" | "md" | "lg";
   loading?: boolean;
   fullWidth?: boolean;
@@ -39,6 +39,11 @@ const variants: Record<
     base: "bg-eva-black text-eva-red border-2 border-eva-red",
     hover: "hover:bg-eva-red hover:text-eva-black",
     active: "active:bg-red-700 active:text-white",
+  },
+  secondary: {
+    base: "bg-eva-black text-eva-cyan border-2 border-eva-cyan",
+    hover: "hover:bg-eva-cyan hover:text-eva-black",
+    active: "active:bg-cyan-700 active:text-eva-black",
   },
   ghost: {
     base: "bg-transparent text-eva-orange border border-eva-mid-gray",

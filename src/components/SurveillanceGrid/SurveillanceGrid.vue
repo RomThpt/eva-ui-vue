@@ -1,14 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from "vue";
 import { motion } from "motion-v";
-
-export interface SurveillanceFeed {
-  id: string;
-  label: string;
-  subLabel?: string;
-  status?: "active" | "signal-lost" | "warning" | "offline";
-  imageUrl?: string;
-}
+import type { SurveillanceFeed } from "./types";
 
 type GridColor = "green" | "cyan" | "orange";
 
