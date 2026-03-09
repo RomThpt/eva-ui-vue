@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* ============================================
+   NERV DESIGN SYSTEM -- DESIGN TOKENS
+   Neon Genesis Evangelion UI
+   ============================================ */
+
+@theme {
+  /* Core EVA Colors */
+  --color-eva-black: #000000;
+  --color-eva-red: #FF0000;
+  --color-eva-orange: #FF9900;
+  --color-eva-green: #00FF00;
+  --color-eva-cyan: #00FFFF;
+  --color-eva-amber: #FFAA00;
+  --color-eva-white: #E0E0E0;
+  --color-eva-dark-gray: #1A1A1A;
+  --color-eva-mid-gray: #555555;
+  --color-eva-panel: #0A0A0A;
+  --color-eva-purple: #9933FF;
+  --color-eva-magenta: #FF00FF;
+  --color-eva-lcd-green: #39FF14;
+
+  /* Semantic aliases */
+  --color-bg-base: #000000;
+  --color-alert-red: #FF0000;
+  --color-text-orange: #FF9900;
+  --color-grid-green: #00FF00;
+  --color-data-blue: #00FFFF;
+  --color-magenta-wave: #FF00FF;
+  --color-lcd-green: #39FF14;
+
+  /* Fonts */
+  --font-eva-display: "Oswald", "Impact", "Arial Narrow", system-ui, sans-serif;
+  --font-eva-mono: "Fira Code", "JetBrains Mono", "Courier New", monospace;
+  --font-eva-body: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-eva-title: "Noto Serif JP", "Playfair Display", "Georgia", "Times New Roman", serif;
+}
