@@ -1,6 +1,12 @@
+![eva-ui banner](https://raw.githubusercontent.com/MattLoyeD/eva-ui/master/docs/banner.png)
+
 # eva-ui-vue
 
 A Vue 3 component library with NERV/MAGI (Evangelion) aesthetic. Port of [eva-ui](https://github.com/MattLoyeD/eva-ui).
+
+![screenshot-dashboard](https://raw.githubusercontent.com/MattLoyeD/eva-ui/master/docs/screenshot-dashboard.png)
+
+![screenshot-emergency](https://raw.githubusercontent.com/MattLoyeD/eva-ui/master/docs/screenshot-emergency.png)
 
 ## Installation
 
