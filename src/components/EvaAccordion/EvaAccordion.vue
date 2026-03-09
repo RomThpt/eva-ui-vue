@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { provide, reactive, type InjectionKey } from "vue";
+import { provide, reactive } from "vue";
+import { accordionKey } from "./context";
 
 interface EvaAccordionProps {
   multiple?: boolean;
@@ -12,13 +13,6 @@ const props = withDefaults(defineProps<EvaAccordionProps>(), {
   defaultOpen: () => [],
   class: "",
 });
-
-export interface AccordionContext {
-  openIds: Set<string>;
-  toggle: (id: string) => void;
-}
-
-export const accordionKey: InjectionKey<AccordionContext> = Symbol("eva-accordion");
 
 const openIds = reactive(new Set<string>(props.defaultOpen));
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, inject } from "vue";
 import { AnimatePresence, motion } from "motion-v";
-import { accordionKey, type AccordionContext } from "./EvaAccordion.vue";
+import { accordionKey, type AccordionContext } from "./context";
 
 type AccordionColor = "cyan" | "white" | "orange" | "green";
 

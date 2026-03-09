@@ -43,7 +43,7 @@ const hex2Transform = computed(
 const pulseAnimation = computed(() => ({
   opacity: [props.opacity, props.opacity * 1.5, props.opacity],
 }));
-const pulseTransition = { duration: 4, repeat: Infinity, ease: "easeInOut" };
+const pulseTransition = { duration: 4, repeat: Infinity, ease: "easeInOut" as const };
 </script>
 
 <template>

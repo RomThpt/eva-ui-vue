@@ -111,11 +111,11 @@ const rightBracketClasses = computed(() => [
     : "opacity-0 translate-x-2",
 ].join(" "));
 
-function onFocus(event: FocusEvent) {
+function onFocus() {
   focused.value = true;
 }
 
-function onBlur(event: FocusEvent) {
+function onBlur() {
   focused.value = false;
 }
 </script>
@@ -151,8 +151,8 @@ function onBlur(event: FocusEvent) {
         :pattern="props.pattern"
         :required="props.required"
         :autofocus="props.autofocus"
-        @focus="onFocus($event); $emit('focus', $event)"
-        @blur="onBlur($event); $emit('blur', $event)"
+        @focus="onFocus(); $emit('focus', $event)"
+        @blur="onBlur(); $emit('blur', $event)"
       />
       <span :class="rightBracketClasses">]</span>
     </div>

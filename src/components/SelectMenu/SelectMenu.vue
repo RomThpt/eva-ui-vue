@@ -85,11 +85,11 @@ const rightAngleClasses = computed(() => [
   focused.value ? `${c.value.text} opacity-100` : "opacity-0",
 ].join(" "));
 
-function onFocus(event: FocusEvent) {
+function onFocus() {
   focused.value = true;
 }
 
-function onBlur(event: FocusEvent) {
+function onBlur() {
   focused.value = false;
 }
 </script>
@@ -115,8 +115,8 @@ function onBlur(event: FocusEvent) {
           :required="props.required"
           :name="props.name"
           :id="props.id"
-          @focus="onFocus($event); $emit('focus', $event)"
-          @blur="onBlur($event); $emit('blur', $event)"
+          @focus="onFocus(); $emit('focus', $event)"
+          @blur="onBlur(); $emit('blur', $event)"
         >
           <option
             v-if="props.placeholder"
